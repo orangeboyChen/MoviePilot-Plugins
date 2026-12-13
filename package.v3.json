@@ -1,0 +1,16 @@
+{
+  "Mini4k": {
+    "name": "Mini4k",
+    "description": "搜索 Mini4k 电影资源并下载种子。",
+    "labels": "站点,搜索,下载,Mini4k",
+    "version": "2.0.0",
+    "icon": "Mini4k.png",
+    "author": "orangeboy",
+    "level": 2,
+    "system_version": ">=3.0.0",
+    "history": {
+      "v2.0.0": "适配 MoviePilot V3，使用新版媒体标识和插件 SDK。",
+      "v1.0.0": "新增 Mini4k 索引器接入，支持登录保存 Cookie、自动重登、搜索电影并展开详情页种子资源。"
+    }
+  }
+}
